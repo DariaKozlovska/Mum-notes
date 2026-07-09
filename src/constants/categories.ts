@@ -1,3 +1,10 @@
+import type { RecipeCategory } from "@/models/Recipe";
+
+export interface RecipeCategoryItem {
+  id: RecipeCategory;
+  title: string;
+}
+
 export const CATEGORIES = [
   {
     id: "breakfast",
@@ -15,4 +22,4 @@ export const CATEGORIES = [
     id: "dinner",
     title: "🍽️ Ужин",
   },
-];
+] satisfies RecipeCategoryItem[];

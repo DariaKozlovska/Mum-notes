@@ -1,19 +1,15 @@
 import { create } from "zustand";
 
-interface RecipeStore {
-  recipes: any[];
+import type { Recipe } from "@/models/Recipe";
 
-  addRecipe: (recipe: any) => void;
+interface RecipeStore {
+  recipes: Recipe[];
+
   removeRecipe: (id: string) => void;
 }
 
 export const useRecipeStore = create<RecipeStore>((set) => ({
   recipes: [],
-
-  addRecipe: (recipe) =>
-    set((state) => ({
-      recipes: [...state.recipes, recipe],
-    })),
 
   removeRecipe: (id) =>
     set((state) => ({

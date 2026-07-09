@@ -15,30 +15,9 @@ export default function RootLayout() {
       />
 
       <Stack.Screen
-        name="breakfast"
+        name="[category]"
         options={{
-          title: "🍳 Завтрак",
-        }}
-      />
-
-      <Stack.Screen
-        name="lunch"
-        options={{
-          title: "🍲 Обед",
-        }}
-      />
-
-      <Stack.Screen
-        name="snack"
-        options={{
-          title: "🍎 Снек",
-        }}
-      />
-
-      <Stack.Screen
-        name="dinner"
-        options={{
-          title: "🍽️ Ужин",
+          title: "Рецепты",
         }}
       />
     </Stack>

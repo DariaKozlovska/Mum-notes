@@ -1,12 +1,18 @@
-import { View, FlatList } from "react-native";
+import { ScreenContainer } from "@/components/ScreenContainer";
+import { ScreenTitle } from "@/components/ScreenTitle";
+import type { RecipeCategory } from "@/models/Recipe";
+import { useRecipesViewModel } from "@/viewmodels/RecipesViewModel";
 
-export default function RecipesScreen() {
+interface RecipesScreenProps {
+  categoryId: RecipeCategory;
+}
+
+export default function RecipesScreen({ categoryId }: RecipesScreenProps) {
+  const viewModel = useRecipesViewModel(categoryId);
+
   return (
-    <View>
-      <FlatList
-        data={[]}
-        renderItem={() => null}
-      />
-    </View>
+    <ScreenContainer centered>
+      <ScreenTitle>{viewModel.title}</ScreenTitle>
+    </ScreenContainer>
   );
 }

@@ -1,7 +1,9 @@
+export type RecipeCategory = "breakfast" | "lunch" | "dinner" | "snack";
+
 export interface Recipe {
   id: string;
   title: string;
-  category: "breakfast" | "lunch" | "dinner" | "snack";
+  category: RecipeCategory;
 
   image?: string;
   link?: string;
